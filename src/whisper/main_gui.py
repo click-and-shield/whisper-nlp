@@ -431,12 +431,12 @@ class MainGui:
                         # The reformulation is valid.
                         print(f"Reformulation is *VALID*", flush=True)
                         self.set_text(text_status, "Reformulation is valid!")
-                        self.sleep(nf, 500)
+                        self.sleep(nf, 1500)
                         break
 
                     print(f"Reformulation is *NOT* valid", flush=True)
                     self.set_text(text_status, "Reformulation is not valid! Please try again.", error=True)
-                    self.sleep(nf, 500)
+                    self.sleep(nf, 1500)
 
                 # Save the reformulation.
                 whisperer.save_reformulation(sentence.id, reformulation_text)
