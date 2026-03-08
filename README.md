@@ -130,3 +130,9 @@ Then:
   You need to submit the reformulation prompt again. Please note that the LLM will generate a different 
   reformulation each time you submit the prompt. 
 * Otherwise, the reformulation is valid.
+
+#### Reveal a message
+
+    cd app
+    python reveal.py --verbose secret-key ../tests/data/haystack.txt message.txt
+
